@@ -4,18 +4,18 @@ MCP server for generating and managing llms.txt documentation files
 
 ## Usage
 
-Add to \claude_desktop_config.json\:
-\\\json
+Add to `claude_desktop_config.json`:
+```json
 {
   "mcpServers": {
     "llm-txt-mcp": {
       "command": "uv",
-      "args": ["run", "--directory", "\D:\Dev\repos", "python", "-m", "llm_txt_mcp"],
-      "env": { "PYTHONPATH": "\D:\Dev\repos/src" }
+      "args": ["run", "--directory", "${__dirname}", "python", "-m", "llm_txt_mcp"],
+      "env": { "PYTHONPATH": "${__dirname}/src" }
     }
   }
 }
-\\\
+```
 
 ## Tools
 
